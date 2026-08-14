@@ -1,0 +1,3 @@
+display_name: Oral History DOCX Editor
+short_description: Faithfully edit interview transcripts with real Word tracked changes.
+default_prompt: Edit this oral history transcript lightly, preserve the speaker's voice and Q&A structure, and keep all changes as Word tracked revisions.
